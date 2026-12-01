@@ -9,6 +9,8 @@ I study whether the assumptions behind cryptanalysis actually hold: for example,
 
 # Papers #
 
+- **A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations** (with Marcelo Arenas and Alejandra Schild). *AAAI Conference on Artificial Intelligence (AAAI-27)*, to appear.  
+  We write Boolean classifiers in their Fourier expansion to compare SHAP values with formal explanations. The two disagree because they combine the same spectral terms differently. We prove that no linear attribution index vanishes exactly on irrelevant features, and build a polynomial index that does.  
 - **[Settling Conjectures on Linear Structures of Inverse ChiChi Generalizations: Four Proofs and a Counterexample](https://eprint.iacr.org/2026/2379)** (with Hui Wang and Kai Hu). Preprint, 2026.  
   ChiChi is the nonlinear layer of the low-latency cipher ChiLow. We settle five open conjectures about the inverses of its generalizations: four are true, and the fifth is false.  
   [PDF](https://eprint.iacr.org/2026/2379.pdf) · [ePrint 2026/2379](https://eprint.iacr.org/2026/2379) · [BibTeX]({{ '/assets/bib/chichi-eprint-2026.bib' | relative_url }})
@@ -18,6 +20,7 @@ I study whether the assumptions behind cryptanalysis actually hold: for example,
 
 # Talks #
 
+- **Explaining Explainable AI: Boolean Functions and the SHAP–Relevancy Gap** (with Marcelo Arenas). Presented at [*Boolean Functions and their Applications (BFA) 2026*](https://boolean.w.uib.no/bfa-2026/).
 - **[Data Complexity and Key Recovery in Differential Cryptanalysis]({{ '/HGI-Talk/' | relative_url }})**. Lightning talk at the HGI Cybersecurity Day 2025, Bochum. [Slides]({{ '/assets/talks/2025/hgi_day_2025.pdf' | relative_url }})
 
 
