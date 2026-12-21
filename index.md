@@ -17,6 +17,7 @@ I study whether the assumptions behind cryptanalysis actually hold: for example,
 
 # Talks #
 
+- **A Quasidifferential Analysis of the Wrong-Key Randomization Hypothesis**. Presented at the Cryptography Seminar, Shandong University, Qingdao, China, December 2026. [Paper](https://doi.org/10.46586/tosc.a39qdk-ib02a)
 - **Explaining Explainable AI: Boolean Functions and the SHAP–Relevancy Gap** (with Marcelo Arenas). Presented at [*Boolean Functions and their Applications (BFA) 2026*](https://boolean.w.uib.no/bfa-2026/).
 - **[Data Complexity and Key Recovery in Differential Cryptanalysis]({{ '/HGI-Talk/' | relative_url }})**. Lightning talk at the HGI Cybersecurity Day 2025, Bochum. [Slides]({{ '/assets/talks/2025/hgi_day_2025.pdf' | relative_url }})
 
