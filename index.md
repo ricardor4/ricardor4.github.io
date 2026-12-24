@@ -9,16 +9,16 @@ I study whether the assumptions behind cryptanalysis actually hold: for example,
 
 # Papers #
 
-- **A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations** (with Marcelo Arenas and Alejandra Schild). *AAAI Conference on Artificial Intelligence (AAAI-27)*, to appear.
+- **A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations** (with Marcelo Arenas and Alejandra Schild). *AAAI Conference on Artificial Intelligence (AAAI-27)*, to appear. Selected for an oral presentation. [Extended version]({{ '/spectral-explanations/' | relative_url }})
 - **[Settling Conjectures on Linear Structures of Inverse ChiChi Generalizations: Four Proofs and a Counterexample](https://eprint.iacr.org/2026/2379)** (with Hui Wang and Kai Hu). Preprint, 2026.  
   [PDF](https://eprint.iacr.org/2026/2379.pdf) · [ePrint 2026/2379](https://eprint.iacr.org/2026/2379) · [BibTeX]({{ '/assets/bib/chichi-eprint-2026.bib' | relative_url }})
 - **[A Quasidifferential Analysis of the Wrong-Key Randomization Hypothesis](https://doi.org/10.46586/tosc.a39qdk-ib02a)** (with Tim Beyne, Gregor Leander and Mariia Mutkovina). *IACR Transactions on Symmetric Cryptology (ToSC)* 2026, Issue 3.  
   [PDF](https://eprint.iacr.org/2026/1848.pdf) · [DOI](https://doi.org/10.46586/tosc.a39qdk-ib02a) · [ePrint 2026/1848](https://eprint.iacr.org/2026/1848) · [BibTeX]({{ '/assets/bib/wkrh-tosc-2026.bib' | relative_url }}) · [Slides (HGI 2025 lightning talk)]({{ '/assets/talks/2025/hgi_day_2025.pdf' | relative_url }})
+- **Explaining Explainable AI: Boolean Functions and the SHAP–Relevancy Gap** (with Marcelo Arenas). Extended abstract at [*Boolean Functions and their Applications (BFA) 2026*](https://boolean.w.uib.no/bfa-2026-program/).
 
 # Talks #
 
 - **A Quasidifferential Analysis of the Wrong-Key Randomization Hypothesis**. Presented at the Cryptography Seminar, Shandong University, Qingdao, China, December 2026. [Paper](https://doi.org/10.46586/tosc.a39qdk-ib02a)
-- **Explaining Explainable AI: Boolean Functions and the SHAP–Relevancy Gap** (with Marcelo Arenas). Presented at [*Boolean Functions and their Applications (BFA) 2026*](https://boolean.w.uib.no/bfa-2026/).
 - **[Data Complexity and Key Recovery in Differential Cryptanalysis]({{ '/HGI-Talk/' | relative_url }})**. Lightning talk at the HGI Cybersecurity Day 2025, Bochum. [Slides]({{ '/assets/talks/2025/hgi_day_2025.pdf' | relative_url }})
 
 
